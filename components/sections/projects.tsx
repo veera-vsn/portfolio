@@ -14,7 +14,7 @@ interface Project {
   flagship?: boolean;
   accent: string;
   accentText: string;
-  repo: string;
+  repo?: string;
   demo?: string;
   problem: string;
   built: string;
