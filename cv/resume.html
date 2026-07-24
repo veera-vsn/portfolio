@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Veera Venkata Satyanarayana — CV</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  @page { size: A4; margin: 7mm 10mm; }
+  body {
+    font-family: "Calibri", "Segoe UI", Arial, sans-serif;
+    font-size: 9.1pt;
+    line-height: 1.24;
+    color: #111;
+  }
+  h1 {
+    font-size: 16pt;
+    letter-spacing: 0.5px;
+    text-align: center;
+  }
+  .contact {
+    text-align: center;
+    font-size: 8.6pt;
+    margin: 1pt 0 4pt;
+    color: #222;
+  }
+  .role-line {
+    text-align: center;
+    font-size: 9.6pt;
+    font-weight: 600;
+    margin-bottom: 2pt;
+  }
+  h2 {
+    font-size: 10pt;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border-bottom: 1.5pt solid #111;
+    margin: 5pt 0 2pt;
+    padding-bottom: 1pt;
+  }
+  .skill-row { margin-bottom: 1pt; }
+  .skill-row b { text-transform: uppercase; font-size: 8.4pt; }
+  .entry { margin-bottom: 3pt; }
+  .entry-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+  .entry-head .title { font-weight: 700; flex: 1; padding-right: 8pt; }
+  .entry-head .meta { font-size: 8pt; color: #333; max-width: 46%; text-align: right; }
+  .sub { font-size: 8.4pt; color: #333; font-style: italic; font-weight: 400; }
+  ul { margin: 0.5pt 0 0 13pt; }
+  li { margin-bottom: 0.5pt; }
+  a { color: #111; text-decoration: none; }
+</style>
+</head>
+<body>
+
+<h1>VEERA VENKATA SATYANARAYANA</h1>
+<p class="role-line">AI Engineer — RAG Systems, Agentic AI Security &amp; Applied Machine Learning</p>
+<p class="contact">+353 89 958 7461 &nbsp;|&nbsp; nargananani2000@gmail.com &nbsp;|&nbsp; github.com/veera-vsn &nbsp;|&nbsp; linkedin.com/in/veera-vsn &nbsp;|&nbsp; Dublin, Ireland</p>
+
+<h2>Skills</h2>
+<p class="skill-row"><b>Programming &amp; Data</b> &nbsp;|&nbsp; Python • SQL • Git • PowerShell • Pandas • NumPy • data preparation • data pipelines</p>
+<p class="skill-row"><b>Machine Learning</b> &nbsp;|&nbsp; scikit-learn • PyTorch • classification • time-series forecasting • rare-event / anomaly detection • model evaluation &amp; error analysis</p>
+<p class="skill-row"><b>Generative AI</b> &nbsp;|&nbsp; LLMs • RAG • prompt design &amp; evaluation • guardrails • BGE-M3 embeddings • vector databases (pgvector, HNSW) • Anthropic &amp; OpenAI APIs • Langfuse</p>
+<p class="skill-row"><b>Cloud &amp; Deployment</b> &nbsp;|&nbsp; Docker • AWS (IAM) • FastAPI • PostgreSQL • Supabase • Next.js / TypeScript • Vercel • Entra ID / Conditional Access</p>
+<p class="skill-row"><b>Responsible AI</b> &nbsp;|&nbsp; human-in-the-loop design • AI security (prompt-injection defence) • GDPR &amp; EU data-residency controls • LLM evaluation (RAGAS, EM/F1)</p>
+<p class="skill-row"><b>Soft Skills</b> &nbsp;|&nbsp; explaining technical work to non-technical audiences • team collaboration • curious, resourceful self-starter</p>
+
+<h2>Projects</h2>
+
+<div class="entry">
+  <div class="entry-head">
+    <span class="title">RA-CapBAC — Risk-Adaptive Security for Agentic AI <span class="sub">(MSc dissertation)</span></span>
+    <span class="meta">Python, ReAct LLM agents, AgentDojo · github.com/veera-vsn/ra-capbac</span>
+  </div>
+  <ul>
+    <li>Designed a runtime risk-scoring gate for LLM tool-calling agents combining semantic similarity, data-provenance trust and per-tool sensitivity.</li>
+    <li>Cut successful prompt-injection attacks from 43.3% to 4.8% across 187 adversarial cases, preserving 63% of benign completions (McNemar&rsquo;s test, p&nbsp;=&nbsp;0.00024).</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-head">
+    <span class="title">RAGSentry — Evaluation-Driven RAG Platform <span class="sub">(in development)</span></span>
+    <span class="meta">Python, pgvector, BGE-M3, Anthropic/OpenAI, Docker · github.com/veera-vsn/RAGSentry</span>
+  </div>
+  <ul>
+    <li>Built an end-to-end RAG pipeline (ingest → chunk → embed → retrieve → generate → cite), benchmarked on the published RAGBench dataset.</li>
+    <li>Implemented dense retrieval (BGE-M3, pgvector HNSW) with a grounding-enforced, citation-required prompt to cut hallucination; extending with RAGAS evaluation and Langfuse observability.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-head">
+    <span class="title">EvidenceOS — AI Compliance Copilot <span class="sub">(deployed)</span></span>
+    <span class="meta">Python, FastAPI, GPT-4o-mini, Langfuse, Next.js, Supabase, AWS · github.com/veera-vsn/EvidenceOS</span>
+  </div>
+  <ul>
+    <li>Built a production LLM pipeline extracting structured, confidence-scored fields from vendor contracts (PDF/DOCX/XLSX), tracing tokens, cost and latency in Langfuse.</li>
+    <li>Paired AI extraction with a 42-rule deterministic validation engine enforcing human-in-the-loop review; deployed on AWS + Vercel with 77 passing tests and GDPR / EU data-residency controls.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-head">
+    <span class="title">Flood Early-Warning Prediction — Time-Series ML</span>
+    <span class="meta">Python, scikit-learn, PyTorch · github.com/veera-vsn/urban_flood_prediction_ML_comparision</span>
+  </div>
+  <ul>
+    <li>Engineered a 252,839-row time-series pipeline from 30 years of sensor data (32 leakage-audited features) to forecast flood events 6 hours ahead.</li>
+    <li>Benchmarked Random Forest, SVM and LSTM on a 1:19 rare-event dataset — 0.942 ROC-AUC, 86.6% recall (LSTM) — with threshold tuning and error analysis.</li>
+  </ul>
+</div>
+
+<h2>Experience</h2>
+
+<div class="entry">
+  <div class="entry-head">
+    <span class="title">Independent AI Engineer — Applied AI Projects</span>
+    <span class="meta">2025 – present, Dublin, Ireland (alongside MSc AI)</span>
+  </div>
+  <ul>
+    <li>Designed and built the four AI systems above end-to-end: an evaluation-driven RAG platform, a production compliance copilot shipped to AWS + Vercel, an adversarially evaluated agent-security gate, and a rare-event forecasting model.</li>
+    <li>Practised production discipline throughout: Docker-Compose dev environments, least-privilege AWS IAM, Architecture Decision Records, LLM observability (Langfuse) and documented technical-challenge logs.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-head">
+    <span class="title">Wipro Limited — Project Engineer <span class="sub">(enterprise identity, security &amp; automation — Microsoft 365 / Entra ID)</span></span>
+    <span class="meta">Apr 2023 – 2025, Hyderabad, India</span>
+  </div>
+  <ul>
+    <li>Built and maintained Conditional Access policies leveraging user risk, device compliance, location and sign-in behaviour to enforce Zero-Trust access models; rolled out SSO and MFA across enterprise and SaaS applications for 10,000+ users.</li>
+    <li>Automated mailbox provisioning, de-provisioning, reporting and licence assignment with PowerShell (~40% less manual effort); systematised Joiner-Mover-Leaver identity lifecycle workflows via Entra ID integrations.</li>
+    <li>Administered Exchange Online at enterprise scale — mail flow / transport rules, connectors, hybrid on-premises mail flow, retention and compliance policies — diagnosing delivery issues with Message Trace and PowerShell.</li>
+    <li>Integrated third-party applications via SAML/OIDC and connected ServiceNow to Entra ID (~25% fewer authentication tickets); supported identity incident response with SOC teams; authored documentation and mentored new engineers.</li>
+  </ul>
+</div>
+
+<h2>Education</h2>
+
+<div class="entry">
+  <div class="entry-head">
+    <span class="title">MSc Artificial Intelligence — National College of Ireland, Dublin</span>
+    <span class="meta">Sept 2025 – Sept 2026 (expected)</span>
+  </div>
+  <ul>
+    <li>Dissertation: RA-CapBAC — risk-adaptive access control mitigating indirect prompt injection in ReAct LLM agents (AgentDojo). Modules incl. Engineering &amp; Evaluating AI Systems; Intelligent Agents &amp; Process Automation; Emerging AI Technologies &amp; Sustainability.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-head">
+    <span class="title">BTech, Electronics &amp; Communication Engineering — Lovely Professional University, India</span>
+    <span class="meta">2018 – 2022</span>
+  </div>
+  <ul>
+    <li>Peer-reviewed computer-vision paper on SSD (Single Shot Detector) object detection, published in JETIR.</li>
+  </ul>
+</div>
+
+<h2>Additional</h2>
+<ul>
+  <li>Based in Dublin; open to roles across Ireland (on-site, hybrid or remote).</li>
+  <li>Currently Stamp 2 (student); eligible for Stamp 1G Graduate Visa on MSc completion, Sept 2026 — no sponsorship needed for graduate roles.</li>
+</ul>
+
+</body>
+</html>
