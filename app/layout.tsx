@@ -9,6 +9,7 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://veera-vsn.vercel.app"),
   title: "Veera Venkata Satyanarayana — AI Engineer | RAG, Agentic AI Security, ML",
   description:
     "MSc AI engineer in Dublin building evaluated RAG pipelines, prompt-injection defences for LLM agents, and production ML systems. View projects: RA-CapBAC, RAGSentry, EvidenceOS.",
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
     title: "Veera Venkata Satyanarayana — AI Engineer | RAG, Agentic AI Security, ML",
     description:
       "MSc AI engineer in Dublin building evaluated RAG pipelines, prompt-injection defences for LLM agents, and production ML systems.",
+    url: "https://veera-vsn.vercel.app",
     type: "website",
   },
 };
